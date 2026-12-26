@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import emailjs from "@emailjs/browser";
 import ParticlesBackground from "../components/ParticlesBackground";
-import astra from "../assets/astra.png";
+import astra from "../assets/Astra.png";
 
 const serviceId = import.meta.env.VITE_SERVICE_ID;
 const templateId = import.meta.env.VITE_TEMPLATE_ID;
